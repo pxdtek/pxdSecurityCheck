@@ -7,7 +7,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>pxdSecurityCheck</RootNamespace>
     <AssemblyName>pxdSecurityCheck</AssemblyName>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
     <Product>pxd Security Check</Product>
     <ApplicationManifest>app.manifest</ApplicationManifest>
     <!-- Rendered by the app's write-icon option (see README); a fresh clone builds without it. -->

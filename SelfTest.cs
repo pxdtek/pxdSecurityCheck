@@ -51,6 +51,8 @@ internal static class SelfTest
             if (!Sample) await RealChecks();
             await Render();
             await Placement();
+            var feedback = Feedback.SelfTest(Dir!);
+            Check("Send feedback: window drawn, ticket sent to a stand-in desk", feedback.Ok, feedback.Detail);
             SingleInstanceCheck();
             if (!Sample) await UpdateChecks();
             Check("Nothing opened a Settings page or asked for administrator rights", Opened.Count == 0, string.Join(", ", Opened));
