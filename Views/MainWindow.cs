@@ -112,10 +112,15 @@ public sealed class MainWindow : Window
         Grid.SetRow(_scroll, 2);
         main.Children.Add(_scroll);
 
-        var bar = new Grid { ColumnDefinitions = new ColumnDefinitions("*,Auto"), Margin = new Thickness(0, 10, 0, 0) };
+        var bar = new Grid { ColumnDefinitions = new ColumnDefinitions("*,Auto,Auto"), Margin = new Thickness(0, 10, 0, 0) };
         bar.Children.Add(_status);
         Grid.SetColumn(_progress, 1);
         bar.Children.Add(_progress);
+        var feedback = new Button { Content = "Send feedback", Classes = { "ghost" }, MinHeight = 28, Padding = new Thickness(12, 2), Margin = new Thickness(8, 0, 0, 0) };
+        ToolTip.SetTip(feedback, "Report a problem, ask a question or suggest an idea. You get a ticket to follow.");
+        feedback.Click += (_, _) => Feedback.Show(this);
+        Grid.SetColumn(feedback, 2);
+        bar.Children.Add(feedback);
         Grid.SetRow(bar, 3);
         main.Children.Add(bar);
 

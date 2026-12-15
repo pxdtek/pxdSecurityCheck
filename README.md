@@ -17,6 +17,7 @@ One page that says how safe a Windows PC is: 28 checks, each with a **Pass**, **
 - **Works without administrator rights.** Almost everything is readable as a normal user (BitLocker through Explorer, the TPM through its device, Secure Boot from the registry). The page says which checks were limited and offers **Restart as administrator** for the rest.
 - **Score:** a pass counts its full weight, a warning half, a failure nothing; checks that don't apply (another antivirus is in charge, say) aren't counted. Important checks (antivirus, firewall, updates, UAC) weigh more.
 - **Copy report** and **Save report** give the results as plain text for a ticket. **Problems only** hides what passed.
+- **Send feedback** from the bottom bar: report a problem, ask a question or suggest an idea without leaving the app. You get a ticket number and a page to follow it, plus an answer by email if you leave an address. Diagnostic info (app version, system, whether it runs as administrator, and its settings) is included only if you leave it ticked, and you can read it first.
 - **pxd standard:** dark pxd title bar, remembers its window, one copy at a time, installed and kept up to date by **[pxd Toolkit](https://github.com/pxdtek/pxdToolkit)**.
 
 | Problems only |
